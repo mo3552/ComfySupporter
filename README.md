@@ -4,6 +4,8 @@
 
 A CustomTkinter desktop GUI for ComfyUI users. Browse and download models from Civitai and Hugging Face Hub in separate tabs, and merge sharded safetensors files back into one.
 
+![ComfySupporter - Civitai tab](docs/screenshots/civitai-tab.png)
+
 ## Tabs
 
 ### Civitai tab

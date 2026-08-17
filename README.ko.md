@@ -4,6 +4,8 @@
 
 ComfyUI 사용자를 위한 CustomTkinter 기반 데스크톱 GUI 도구입니다. Civitai와 Hugging Face Hub 모델을 각각 탭으로 분리해 탐색·다운로드하고, 분할된 safetensors 파일을 하나로 병합할 수 있습니다.
 
+![ComfySupporter - Civitai 탭](docs/screenshots/civitai-tab.png)
+
 ## 탭 구성
 
 ### Civitai 탭
