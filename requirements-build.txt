@@ -1,0 +1,4 @@
+# Build-time only — not needed to just run the app from source.
+# Install alongside requirements.txt when packaging a standalone executable:
+#   pip install -r requirements.txt -r requirements-build.txt
+pyinstaller>=6.0

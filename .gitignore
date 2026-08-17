@@ -1,0 +1,26 @@
+# Secrets / local settings — never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded model files
+ai_models/
+*.safetensors
+*.ckpt
+*.bin
+*.gguf
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PyInstaller build output (rebuilt via packaging/build_*.{bat,sh})
+/build/
+/dist/
+*.spec.bak
