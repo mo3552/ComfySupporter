@@ -198,7 +198,7 @@ class SettingsDialog(ctk.CTkToplevel):
             except Exception as e:  # noqa: BLE001
                 self.after(
                     0,
-                    lambda: self.hf_token_status.configure(
+                    lambda e=e: self.hf_token_status.configure(
                         text=t("settings.token_invalid", error=e), text_color="#e0473e"
                     ),
                 )

@@ -212,7 +212,7 @@ class HuggingFaceTab(ctk.CTkFrame):
                     repo_id, "", revision=revision, repo_type=repo_type, token=token
                 )
             except hf_client.HfRepoError as e:
-                self.after(0, lambda: self._on_load_error(str(e)))
+                self.after(0, lambda e=e: self._on_load_error(str(e)))
                 return
             self.after(0, lambda: self._on_load_success(repo_id, entries))
 
@@ -267,7 +267,7 @@ class HuggingFaceTab(ctk.CTkFrame):
                     repo_id, path_in_repo, revision=revision, repo_type=repo_type, token=token
                 )
             except hf_client.HfRepoError as e:
-                self.after(0, lambda: self._on_load_error(str(e)))
+                self.after(0, lambda e=e: self._on_load_error(str(e)))
                 return
             self.after(0, lambda: self._finish_folder_load(iid, entries))
 
@@ -317,7 +317,7 @@ class HuggingFaceTab(ctk.CTkFrame):
             try:
                 filenames = self._resolve_filenames(selection, repo_id, revision, repo_type, token)
             except hf_client.HfRepoError as e:
-                self.after(0, lambda: self._on_download_error(str(e)))
+                self.after(0, lambda e=e: self._on_download_error(str(e)))
                 return
 
             if not filenames:
@@ -351,7 +351,7 @@ class HuggingFaceTab(ctk.CTkFrame):
                     flatten=flatten,
                 )
             except hf_client.HfRepoError as e:
-                self.after(0, lambda: self._on_download_error(str(e)))
+                self.after(0, lambda e=e: self._on_download_error(str(e)))
                 return
 
             if not self._cancel_flag:

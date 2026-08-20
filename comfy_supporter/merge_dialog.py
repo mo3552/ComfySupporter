@@ -204,10 +204,10 @@ class MergeDialog(ctk.CTkToplevel):
                     should_cancel=lambda: self._cancel_flag,
                 )
             except sm.SafetensorsMergeError as e:
-                self.after(0, lambda: self._on_merge_error(str(e)))
+                self.after(0, lambda e=e: self._on_merge_error(str(e)))
                 return
             except Exception as e:  # noqa: BLE001
-                self.after(0, lambda: self._on_merge_error(t("merge.unexpected_error", error=e)))
+                self.after(0, lambda e=e: self._on_merge_error(t("merge.unexpected_error", error=e)))
                 return
 
             if delete_after:

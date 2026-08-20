@@ -153,7 +153,7 @@ class CivitaiTab(ctk.CTkFrame):
             try:
                 info = cc.fetch_version_info(air, api_key=api_key)
             except cc.CivitaiError as e:
-                self.after(0, lambda: self._on_load_error(str(e)))
+                self.after(0, lambda e=e: self._on_load_error(str(e)))
                 return
             self.after(0, lambda: self._on_load_success(info))
 
